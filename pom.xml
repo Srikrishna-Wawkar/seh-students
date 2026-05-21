@@ -12,8 +12,8 @@
 	<groupId>com.seh</groupId>
 	<artifactId>seh-students</artifactId>
 	<version>0.0.1-RELEASE</version>
-	<name>seh-students</name>
-	<description>SEH Students CRUD API using Spring Boot</description>
+	<name>seh-student</name>
+	<description>SEH Student CRUD API using Spring Boot</description>
 	<properties>
 		<java.version>17</java.version>
 		<!-- JaCoCo Properties -->
@@ -109,13 +109,14 @@
 	<distributionManagement>
     <snapshotRepository>
         <id>snapshots</id>
-        <name>mt-frontend-ep-seh-students-snapshots-snapshots</name>
-        <url>https://trialmse12e.jfrog.io/artifactory/seh-students-snapshots</url>
+        <name>INNMCND2403S6B-snapshots</name>
+        <url>http://172.20.180.121:8081/artifactory/seh-student-snapshots</url>
     </snapshotRepository>
+
     <repository>
         <id>central</id>
-        <name>mt-frontend-ep-seh-students-releases-releases</name>
-        <url>https://trialmse12e.jfrog.io/artifactory/seh-students-releases</url>
+        <name>INNMCND2403S6B-releases</name>
+        <url>http://172.20.180.121:8081/artifactory/seh-student-releases</url>
     </repository>
 </distributionManagement>
 </project>
